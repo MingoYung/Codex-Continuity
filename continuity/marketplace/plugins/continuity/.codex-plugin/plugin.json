@@ -1,0 +1,13 @@
+{
+  "name": "continuity",
+  "version": "1.0.9",
+  "description": "保存工程交接记录，在上下文多次压缩后将未完成工作移交给新会话。",
+  "author": { "name": "Local workspace" },
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "工程会话交接",
+    "shortDescription": "记录压缩次数、工程证据与接手状态",
+    "longDescription": "连续两组特征性重连、累计 12 次有效压缩或内联图片超过 20 MiB，任一命中即在安全停点核对交接。无图也监测重连，图片达到 12 MiB 静默备档。保留持续模式、工作目录、分组和 PR。",
+    "category": "Productivity"
+  }
+}

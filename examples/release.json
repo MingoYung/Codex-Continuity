@@ -1,0 +1,42 @@
+{
+  "objective": "发布资料库",
+  "groups": [
+    {
+      "title": "发布准备",
+      "items": [
+        {
+          "title": "核对示例计划包含两组任务",
+          "priority": "P0",
+          "requirement": "文件检查"
+        },
+        {
+          "title": "构建本地预览并核对分组",
+          "priority": "P0",
+          "depends": [
+            "01"
+          ],
+          "requirement": "预览测试"
+        }
+      ]
+    },
+    {
+      "title": "复核和交付",
+      "items": [
+        {
+          "title": "负责人审阅演示记录",
+          "state": "me",
+          "depends": [
+            "02"
+          ]
+        },
+        {
+          "title": "归档最终验收记录",
+          "depends": [
+            "03"
+          ],
+          "priority": "P1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Per-machine configuration, credentials, snapshots, backups and build output
+/local/
+/node_modules/
+/artifacts/
+/dist/
+/coverage/
+/continuity/outputs/
+/continuity/work/
+**/.env
+**/.env.*
+*.key
+*.pem
+*.sqlite*
+*.db
+*.log
+*.tmp
+*.zip
+*.exe
+*.jsonl
+*.pyc
+**/__pycache__/
+**/.codex-goal-*.json
+/.codex/
+/PROGRESS.md
+/continuity/PROGRESS.md
+.DS_Store
+Thumbs.db

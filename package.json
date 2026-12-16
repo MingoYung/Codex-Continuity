@@ -1,0 +1,28 @@
+{
+  "name": "continuity-goals",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "goals": "node continuity/marketplace/plugins/continuity-goals/skills/continuity-goals/scripts/goals.mjs",
+    "test:handoff": "node --test tests/continuity.test.mjs && python -B -X utf8 tests/continuity_handoff.py",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node tools/verify.mjs",
+    "demo": "node tools/demo.mjs",
+    "status": "node tools/manage.mjs status",
+    "install:local": "node tools/manage.mjs install",
+    "revert:update": "node tools/manage.mjs revert-update",
+    "restore": "node tools/manage.mjs restore",
+    "configure": "node tools/configure.mjs",
+    "test:core": "python -B -X utf8 -m unittest discover -s continuity/marketplace/tests -q",
+    "test:all": "npm test && npm run test:core && python -B -X utf8 tests/continuity_handoff.py"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

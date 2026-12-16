@@ -1,0 +1,14 @@
+{
+  "name": "continuity-goals",
+  "version": "1.1.0",
+  "description": "管理长期工程的子目标、依赖关系和验收依据，基于同一份清单生成工程交接记录。",
+  "author": {
+    "name": "Local workspace"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Continuity 目标管理",
+    "shortDescription": "读取目标进度、判断下一步并整理交接记录",
+    "category": "Productivity"
+  }
+}

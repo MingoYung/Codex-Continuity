@@ -1,0 +1,89 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^(startup|resume|compact)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "commandWindows": "py -3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "commandWindows": "py -3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "commandWindows": "py -3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "commandWindows": "py -3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "commandWindows": "py -3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "Interrupt": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "commandWindows": "py -3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "commandWindows": "py -3 -B -I -X utf8 -c \"import os,sys; p=os.path.join(os.environ.get('PLUGIN_ROOT') or os.environ['CLAUDE_PLUGIN_ROOT'],'scripts'); sys.path.insert(0,p); import continuity; sys.exit(continuity.main())\" hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}
